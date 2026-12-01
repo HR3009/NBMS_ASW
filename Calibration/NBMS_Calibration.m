@@ -447,24 +447,24 @@ RegenAllowedTime.CoderInfo.CustomAttributes.DefinitionFile='DID.c';
 
 %% SOC Vs OCV LOOKUP TABLE CONSTANT
 
-%SOC Vs OCV (DISCHARGING)
-    % X_SOC_VS_OCV_DISCH 
-    X_SOC_VS_OCV_DISCH = Simulink.Parameter;
-    X_SOC_VS_OCV_DISCH.Value = [0; 5; 10; 15; 20; 25; 30; 35; 40; 45; 50; 55; 60; 65; 70; 75; 80; 85; 90; 95; 100;];
-    X_SOC_VS_OCV_DISCH.DataType = 'double';
-    X_SOC_VS_OCV_DISCH.CoderInfo.StorageClass = 'Custom';
-    X_SOC_VS_OCV_DISCH.CoderInfo.CustomStorageClass = 'ExportToFile';
-    X_SOC_VS_OCV_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
-    X_SOC_VS_OCV_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
-
-    % Y_SOC_VS_OCV_DISCH 
-    Y_SOC_VS_OCV_DISCH = Simulink.Parameter;
-    Y_SOC_VS_OCV_DISCH.Value = [-20 -10 0 10 25 45 55];
-    Y_SOC_VS_OCV_DISCH.DataType = 'double';
-    Y_SOC_VS_OCV_DISCH.CoderInfo.StorageClass = 'Custom';
-    Y_SOC_VS_OCV_DISCH.CoderInfo.CustomStorageClass = 'ExportToFile';
-    Y_SOC_VS_OCV_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
-    Y_SOC_VS_OCV_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
+% %SOC Vs OCV (DISCHARGING)
+%     % X_SOC_VS_OCV_DISCH 
+%     X_SOC_VS_OCV_DISCH = Simulink.Parameter;
+%     X_SOC_VS_OCV_DISCH.Value = [0; 5; 10; 15; 20; 25; 30; 35; 40; 45; 50; 55; 60; 65; 70; 75; 80; 85; 90; 95; 100;];
+%     X_SOC_VS_OCV_DISCH.DataType = 'double';
+%     X_SOC_VS_OCV_DISCH.CoderInfo.StorageClass = 'Custom';
+%     X_SOC_VS_OCV_DISCH.CoderInfo.CustomStorageClass = 'ExportToFile';
+%     X_SOC_VS_OCV_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+%     X_SOC_VS_OCV_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
+% 
+%     % Y_SOC_VS_OCV_DISCH 
+%     Y_SOC_VS_OCV_DISCH = Simulink.Parameter;
+%     Y_SOC_VS_OCV_DISCH.Value = [-20 -10 0 10 25 45 55];
+%     Y_SOC_VS_OCV_DISCH.DataType = 'double';
+%     Y_SOC_VS_OCV_DISCH.CoderInfo.StorageClass = 'Custom';
+%     Y_SOC_VS_OCV_DISCH.CoderInfo.CustomStorageClass = 'ExportToFile';
+%     Y_SOC_VS_OCV_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+%     Y_SOC_VS_OCV_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
 
     % TABLE_SOC_VS_OCV_DISCH 
     % TABLE_SOC_VS_OCV_DISCH = Simulink.Parameter;
@@ -500,23 +500,23 @@ RegenAllowedTime.CoderInfo.CustomAttributes.DefinitionFile='DID.c';
 
 
 % SOC Vs OCV Table (CHARGING)
-    % X_SOC_VS_OCV_CHG 
-    X_SOC_VS_OCV_CHG = Simulink.Parameter;
-    X_SOC_VS_OCV_CHG.Value = [0; 5; 10; 15; 20; 25; 30; 35; 40; 45; 50; 55; 60; 65; 70; 75; 80; 85; 90; 95; 100;];
-    X_SOC_VS_OCV_CHG.DataType = 'double';
-    X_SOC_VS_OCV_CHG.CoderInfo.StorageClass = 'Custom';
-    X_SOC_VS_OCV_CHG.CoderInfo.CustomStorageClass = 'ExportToFile';
-    X_SOC_VS_OCV_CHG.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
-    X_SOC_VS_OCV_CHG.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
-
-    % Y_SOC_VS_OCV_CHG 
-    Y_SOC_VS_OCV_CHG = Simulink.Parameter;
-    Y_SOC_VS_OCV_CHG.Value = [-20 -10 0 10 25 45 55];
-    Y_SOC_VS_OCV_CHG.DataType = 'double';
-    Y_SOC_VS_OCV_CHG.CoderInfo.StorageClass = 'Custom';
-    Y_SOC_VS_OCV_CHG.CoderInfo.CustomStorageClass = 'ExportToFile';
-    Y_SOC_VS_OCV_CHG.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
-    Y_SOC_VS_OCV_CHG.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
+    % % X_SOC_VS_OCV_CHG 
+    % X_SOC_VS_OCV_CHG = Simulink.Parameter;
+    % X_SOC_VS_OCV_CHG.Value = [0; 5; 10; 15; 20; 25; 30; 35; 40; 45; 50; 55; 60; 65; 70; 75; 80; 85; 90; 95; 100;];
+    % X_SOC_VS_OCV_CHG.DataType = 'double';
+    % X_SOC_VS_OCV_CHG.CoderInfo.StorageClass = 'Custom';
+    % X_SOC_VS_OCV_CHG.CoderInfo.CustomStorageClass = 'ExportToFile';
+    % X_SOC_VS_OCV_CHG.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+    % X_SOC_VS_OCV_CHG.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
+    % 
+    % % Y_SOC_VS_OCV_CHG 
+    % Y_SOC_VS_OCV_CHG = Simulink.Parameter;
+    % Y_SOC_VS_OCV_CHG.Value = [-20 -10 0 10 25 45 55];
+    % Y_SOC_VS_OCV_CHG.DataType = 'double';
+    % Y_SOC_VS_OCV_CHG.CoderInfo.StorageClass = 'Custom';
+    % Y_SOC_VS_OCV_CHG.CoderInfo.CustomStorageClass = 'ExportToFile';
+    % Y_SOC_VS_OCV_CHG.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+    % Y_SOC_VS_OCV_CHG.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
 
     % % TABLE_SOC_VS_OCV_CHG
     % TABLE_SOC_VS_OCV_CHG = Simulink.Parameter;
@@ -552,24 +552,24 @@ RegenAllowedTime.CoderInfo.CustomAttributes.DefinitionFile='DID.c';
 
 %% DCIR LOOKUP TABLE
 
-% DCIR - DISCHARGE (ohms)
-    % X_DCIR_DISCH 
-    X_DCIR_DISCH = Simulink.Parameter;
-    X_DCIR_DISCH.Value = [-20; -10; 0; 10; 25; 45; 60;];
-    X_DCIR_DISCH.DataType = 'double';
-    X_DCIR_DISCH.CoderInfo.StorageClass = 'Custom';
-    X_DCIR_DISCH.CoderInfo.CustomStorageClass = 'ExportToFile';
-    X_DCIR_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
-    X_DCIR_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
-
-    % Y_DCIR_DISCH 
-    Y_DCIR_DISCH = Simulink.Parameter;
-    Y_DCIR_DISCH.Value = [0 10 20 30 40 50 60 70 80 90 100];
-    Y_DCIR_DISCH.DataType = 'double';
-    Y_DCIR_DISCH.CoderInfo.StorageClass = 'Custom';
-    Y_DCIR_DISCH.CoderInfo.CustomStorageClass = 'ExportToFile';
-    Y_DCIR_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
-    Y_DCIR_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
+% % DCIR - DISCHARGE (ohms)
+%     % X_DCIR_DISCH 
+%     X_DCIR_DISCH = Simulink.Parameter;
+%     X_DCIR_DISCH.Value = [-20; -10; 0; 10; 25; 45; 60;];
+%     X_DCIR_DISCH.DataType = 'double';
+%     X_DCIR_DISCH.CoderInfo.StorageClass = 'Custom';
+%     X_DCIR_DISCH.CoderInfo.CustomStorageClass = 'ExportToFile';
+%     X_DCIR_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+%     X_DCIR_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
+% 
+%     % Y_DCIR_DISCH 
+%     Y_DCIR_DISCH = Simulink.Parameter;
+%     Y_DCIR_DISCH.Value = [0 10 20 30 40 50 60 70 80 90 100];
+%     Y_DCIR_DISCH.DataType = 'double';
+%     Y_DCIR_DISCH.CoderInfo.StorageClass = 'Custom';
+%     Y_DCIR_DISCH.CoderInfo.CustomStorageClass = 'ExportToFile';
+%     Y_DCIR_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+%     Y_DCIR_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
 
     % % TABLE_DCIR_DISCH (7x11 Matrix: Temp [BP1] x SOC [BP2])
     % TABLE_DCIR_DISCH = Simulink.Parameter;
@@ -589,24 +589,24 @@ RegenAllowedTime.CoderInfo.CustomAttributes.DefinitionFile='DID.c';
     % TABLE_DCIR_DISCH.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
     % TABLE_DCIR_DISCH.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
 
-% DCIR - CHARGE (Ohms)
-    % X_DCIR_CHG 
-    X_DCIR_CHG = Simulink.Parameter;
-    X_DCIR_CHG.Value = [-20; -10; 0; 10; 25; 45; 60;];
-    X_DCIR_CHG.DataType = 'double';
-    X_DCIR_CHG.CoderInfo.StorageClass = 'Custom';
-    X_DCIR_CHG.CoderInfo.CustomStorageClass = 'ExportToFile';
-    X_DCIR_CHG.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
-    X_DCIR_CHG.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
-
-    % Y_DCIR_CHG
-    Y_DCIR_CHG = Simulink.Parameter;
-    Y_DCIR_CHG.Value = [0 10 20 30 40 50 60 70 80 90 100];
-    Y_DCIR_CHG.DataType = 'double';
-    Y_DCIR_CHG.CoderInfo.StorageClass = 'Custom';
-    Y_DCIR_CHG.CoderInfo.CustomStorageClass = 'ExportToFile';
-    Y_DCIR_CHG.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
-    Y_DCIR_CHG.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
+% % DCIR - CHARGE (Ohms)
+%     % X_DCIR_CHG 
+%     X_DCIR_CHG = Simulink.Parameter;
+%     X_DCIR_CHG.Value = [-20; -10; 0; 10; 25; 45; 60;];
+%     X_DCIR_CHG.DataType = 'double';
+%     X_DCIR_CHG.CoderInfo.StorageClass = 'Custom';
+%     X_DCIR_CHG.CoderInfo.CustomStorageClass = 'ExportToFile';
+%     X_DCIR_CHG.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+%     X_DCIR_CHG.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
+% 
+%     % Y_DCIR_CHG
+%     Y_DCIR_CHG = Simulink.Parameter;
+%     Y_DCIR_CHG.Value = [0 10 20 30 40 50 60 70 80 90 100];
+%     Y_DCIR_CHG.DataType = 'double';
+%     Y_DCIR_CHG.CoderInfo.StorageClass = 'Custom';
+%     Y_DCIR_CHG.CoderInfo.CustomStorageClass = 'ExportToFile';
+%     Y_DCIR_CHG.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+%     Y_DCIR_CHG.CoderInfo.CustomAttributes.DefinitionFile = 'DID.c';
 
     % % TABLE_DCIR_CHG 
     % TABLE_DCIR_CHG = Simulink.Parameter;
