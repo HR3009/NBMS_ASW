@@ -238,7 +238,7 @@ CAL_15_SOC_WRN_THRSH.CoderInfo.CustomAttributes.DefinitionFile='DID.c';
 
 %CAL_15_SOC_WRN_RVL_THRSH
 CAL_15_SOC_WRN_RVL_THRSH =Simulink.Parameter;
-CAL_15_SOC_WRN_RVL_THRSH.Value =15; 
+CAL_15_SOC_WRN_RVL_THRSH.Value =16; 
 CAL_15_SOC_WRN_RVL_THRSH.DataType='uint8';
 CAL_15_SOC_WRN_RVL_THRSH.CoderInfo.StorageClass='Custom';
 CAL_15_SOC_WRN_RVL_THRSH.CoderInfo.CustomStorageClass='ExportToFile';
