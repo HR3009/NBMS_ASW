@@ -82,7 +82,7 @@ CAL_CV_WAIT_TIMER.CoderInfo.CustomAttributes.DefinitionFile='DID.c';
 
 %CAL_CV_END_THRSH
 CAL_CV_END_THRSH =Simulink.Parameter;
-CAL_CV_END_THRSH.Value =4220; 
+CAL_CV_END_THRSH.Value =4200; 
 CAL_CV_END_THRSH.DataType='uint16';
 CAL_CV_END_THRSH.CoderInfo.StorageClass='Custom';
 CAL_CV_END_THRSH.CoderInfo.CustomStorageClass='ExportToFile';
