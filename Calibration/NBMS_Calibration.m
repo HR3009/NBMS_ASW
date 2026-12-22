@@ -631,4 +631,26 @@ RegenAllowedTime.CoderInfo.CustomAttributes.DefinitionFile='DID.c';
 CAL_CV_ChargeTime =Simulink.Parameter;
 CAL_CV_ChargeTime.Value =1; 
 CAL_CV_ChargeTime.DataType='fixdt(0,8,0.01,0)';
-CAL_CV_ChargeTime.CoderInfo.StorageClass='ExportedGlobal';
+CAL_CV_ChargeTime.CoderInfo.StorageClass='Custom';
+CAL_CV_ChargeTime.CoderInfo.CustomStorageClass='ExportToFile';
+CAL_CV_ChargeTime.CoderInfo.CustomAttributes.HeaderFile='DID.h';
+CAL_CV_ChargeTime.CoderInfo.CustomAttributes.DefinitionFile='DID.c';
+%% MACROS
+
+%CAL_MinCellVt
+CAL_MinCellVt = Simulink.Parameter;
+CAL_MinCellVt.Value = 2.25;
+CAL_MinCellVt.DataType = 'double';
+CAL_MinCellVt.CoderInfo.StorageClass = 'Custom';
+CAL_MinCellVt.CoderInfo.CustomStorageClass = 'Define';
+CAL_MinCellVt.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+
+%CAL_PrechgRatio
+CAL_PrechgRatio = Simulink.Parameter;
+CAL_PrechgRatio.Value = 0.95;
+CAL_PrechgRatio.DataType = 'double';
+CAL_PrechgRatio.CoderInfo.StorageClass = 'Custom';
+CAL_PrechgRatio.CoderInfo.CustomStorageClass = 'Define';
+CAL_PrechgRatio.CoderInfo.CustomAttributes.HeaderFile = 'DID.h';
+
+
